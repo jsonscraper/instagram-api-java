@@ -55,6 +55,7 @@ public final class Instagram extends Client {
  public HttpResponse<byte[]> v1_search_users(Map<String,?> params)throws IOException,InterruptedException{return request("/v1/search/users",params);}
  public HttpResponse<byte[]> v1_search_music(Map<String,?> params)throws IOException,InterruptedException{return request("/v1/search/music",params);}
  public HttpResponse<byte[]> v1_fbsearch_places(Map<String,?> params)throws IOException,InterruptedException{return request("/v1/fbsearch/places",params);}
+ public HttpResponse<byte[]> v2_location_search(Map<String,?> params)throws IOException,InterruptedException{return request("/v2/location/search",params);}
  public HttpResponse<byte[]> v1_fbsearch_topsearch(Map<String,?> params)throws IOException,InterruptedException{return request("/v1/fbsearch/topsearch",params);}
  public HttpResponse<byte[]> v2_user_by_id(Map<String,?> params)throws IOException,InterruptedException{return request("/v2/user/by/id",params);}
  public HttpResponse<byte[]> v2_user_by_username(Map<String,?> params)throws IOException,InterruptedException{return request("/v2/user/by/username",params);}
@@ -82,6 +83,7 @@ public final class Instagram extends Client {
  public HttpResponse<byte[]> v2_track_by_id(Map<String,?> params)throws IOException,InterruptedException{return request("/v2/track/by/id",params);}
  public HttpResponse<byte[]> v2_hashtag_by_name(Map<String,?> params)throws IOException,InterruptedException{return request("/v2/hashtag/by/name",params);}
  public HttpResponse<byte[]> v2_hashtag_medias_top(Map<String,?> params)throws IOException,InterruptedException{return request("/v2/hashtag/medias/top",params);}
+ public HttpResponse<byte[]> gql_hashtag_medias(Map<String,?> params)throws IOException,InterruptedException{return request("/gql/hashtag/medias",params);}
  public HttpResponse<byte[]> v2_hashtag_medias_recent(Map<String,?> params)throws IOException,InterruptedException{return request("/v2/hashtag/medias/recent",params);}
  public HttpResponse<byte[]> v2_highlight_by_id(Map<String,?> params)throws IOException,InterruptedException{return request("/v2/highlight/by/id",params);}
  public HttpResponse<byte[]> v2_search_hashtags(Map<String,?> params)throws IOException,InterruptedException{return request("/v2/search/hashtags",params);}

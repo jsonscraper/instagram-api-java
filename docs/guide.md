@@ -7,7 +7,7 @@
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://www.postman.com/jsonscraper/workspace/jsonscraper/collection/52903714-fe84d353-0a19-431f-a39d-1c2640d96fb0)
 
-Official Java client for the [jsonscraper Instagram Scraper API](https://jsonscraper.com/services/ig-scraper-api?utm_source=github&utm_medium=sdk&utm_campaign=instagram-api-java&utm_content=readme). **97 documented GET routes**, simple installation, configurable requests, working examples, and responses ready for your application.
+Official Java client for the [jsonscraper Instagram Scraper API](https://jsonscraper.com/services/ig-scraper-api?utm_source=github&utm_medium=sdk&utm_campaign=instagram-api-java&utm_content=readme). **99 documented GET routes**, simple installation, configurable requests, working examples, and responses ready for your application.
 
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="quickstart-mobile-dark.svg">
@@ -50,7 +50,7 @@ cd instagram-api-java
 mvn install
 ```
 
-After `mvn install`, add `com.jsonscraper:instagram-api:0.1.2` to your application dependencies. This version installs locally; it is not yet published to Maven Central.
+After `mvn install`, add `com.jsonscraper:instagram-api:0.1.3` to your application dependencies. This version installs locally; it is not yet published to Maven Central.
 
 To develop from a checkout, clone this repository and install its dependencies using the package manager for this SDK.
 
@@ -104,7 +104,7 @@ The profile response follows this shape (shortened; fields can be absent or null
 
 ## Available methods
 
-97 named API methods are available. Start with these commonly used requests, then open the [complete method reference](endpoints.md) for every method and its parameters.
+99 named API methods are available. Start with these commonly used requests, then open the [complete method reference](endpoints.md) for every method and its parameters.
 
 | Use case | SDK method | Query parameters |
 | --- | --- | --- |

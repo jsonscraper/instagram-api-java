@@ -7,7 +7,7 @@
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://www.postman.com/jsonscraper/workspace/jsonscraper/collection/52903714-fe84d353-0a19-431f-a39d-1c2640d96fb0)
 
-A small, configurable client with named methods and ready-to-run examples. Supports **97 Instagram Scraper API methods**.
+A small, configurable client with named methods and ready-to-run examples. Supports **99 Instagram Scraper API methods**.
 
 **Package:** `com.jsonscraper:instagram-api` · **[Methods](#main-methods)** · **[Examples](#ready-to-run-examples)** · **[Documentation](docs/guide.md)**
 
@@ -65,7 +65,7 @@ The API payload is in `ig`. Live calls require a valid API license and may consu
 
 ## Main methods
 
-97 methods are available. Common starting points:
+99 methods are available. Common starting points:
 
 | What you need | Method |
 | --- | --- |
@@ -88,7 +88,7 @@ The API payload is in `ig`. Live calls require a valid API license and may consu
 
 Each example includes command-line parameters, key setup, timeouts, error handling and response output. Run it with `--help` first; this makes no API request.
 
-**[Browse all 97 complete examples](examples/README.md)** · **[Full method and parameter reference](docs/endpoints.md)**
+**[Browse all 99 complete examples](examples/README.md)** · **[Full method and parameter reference](docs/endpoints.md)**
 
 ## Configuration
 

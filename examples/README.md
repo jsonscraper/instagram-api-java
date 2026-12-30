@@ -782,3 +782,18 @@ java -cp target/classes:examples/endpoints V3FbsearchAccounts --help
 java -cp target/classes:examples/endpoints V3FbsearchPlaces --help
 ```
 
+## Find Instagram posts and Reels ranked by hashtag relevance
+
+[Open the complete example](endpoints/GqlHashtagMedias.java) · `GET /gql/hashtag/medias`
+
+```sh
+java -cp target/classes:examples/endpoints GqlHashtagMedias --help
+```
+
+## Search Instagram places by name
+
+[Open the complete example](endpoints/V2LocationSearch.java) · `GET /v2/location/search`
+
+```sh
+java -cp target/classes:examples/endpoints V2LocationSearch --help
+```
